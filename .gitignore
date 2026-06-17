@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# environment variables
+.env
+
+# local players
+players/*
+!players/random/
+!players/random/**
+players/random/__pycache__/
+players/random/**/*.py[oc]
+
+# data
+data/*
+!data/card_images/
+data/card_images/*
+!data/card_images/card_back.png
+
+# simulation output
+output/*
+!output/.gitkeep

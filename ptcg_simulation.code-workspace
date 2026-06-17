@@ -1,0 +1,32 @@
+{
+    "folders": [
+        {
+            "path": ".",
+            "name": "PTCG Simulation"
+        }
+    ],
+    "settings": {
+        "[python]": {
+            "editor.formatOnSave": true,
+            "editor.codeActionsOnSave": {
+                "source.fixAll": "explicit",
+                "source.organizeImports": "explicit"
+            },
+            "editor.defaultFormatter": "charliermarsh.ruff"
+        },
+        "[markdown]": {
+            "editor.formatOnSave": true,
+            "editor.codeActionsOnSave": {
+                "source.fixAll.markdownlint": "explicit"
+            }
+        },
+        "files.exclude": {
+            "**/.venv/**": true,
+            "**/.git/**": true,
+            "**/.pytest_cache/**": true,
+            "**/.ruff_cache/**": true,
+            "**/.pyrightcache/**": true,
+            "**/__pycache__/**": true,
+        }
+    }
+}

@@ -1,0 +1,144 @@
+version: "3"
+
+vars:
+  UV: uv
+  IMAGE_NAME: ptcg-simulation
+  PLAYER_A: random
+  PLAYER_B: random
+  OPPONENT: random
+
+tasks:
+  default:
+    desc: Show available tasks
+    cmds:
+      - task --list
+
+  install:
+    desc: Install runtime dependencies
+    cmds:
+      - "{{.UV}} sync"
+
+  install:dev:
+    desc: Install runtime and dev dependencies
+    cmds:
+      - "{{.UV}} sync --group dev"
+
+  battle:
+    desc: "Run battle locally (Linux only). Vars PLAYER_A, PLAYER_B = players/ names (default random)"
+    deps: [install]
+    cmds:
+      - "{{.UV}} run ptcg-battle --player-a {{.PLAYER_A}} --player-b {{.PLAYER_B}}"
+
+  battle:docker:
+    desc: "Run battle in Docker. Vars PLAYER_A, PLAYER_B = players/ names (default random)"
+    cmds:
+      - ./scripts/run_battle_docker.sh --player-a {{.PLAYER_A}} --player-b {{.PLAYER_B}}
+
+  battle:run:
+    desc: "Run battle (Docker on macOS, native on Linux). Vars PLAYER_A, PLAYER_B (default random)"
+    cmds:
+      - |
+        case "$(uname -s)" in
+          Darwin) task battle:docker PLAYER_A="{{.PLAYER_A}}" PLAYER_B="{{.PLAYER_B}}" ;;
+          *) task battle PLAYER_A="{{.PLAYER_A}}" PLAYER_B="{{.PLAYER_B}}" ;;
+        esac
+
+  player:scaffold:
+    desc: "Create players/NAME. Vars NAME, MODE=scratch|ported, FROM=existing player"
+    cmds:
+      - "{{.UV}} run python scripts/scaffold_player.py {{.NAME}} {{if .MODE}}--mode {{.MODE}}{{end}} {{if .FROM}}--from-player {{.FROM}}{{end}}"
+
+  player:validate:
+    desc: "Validate players/NAME without importing the native CABT engine"
+    cmds:
+      - "{{.UV}} run python scripts/validate_player.py {{.NAME}}"
+
+  player:validate:all:
+    desc: "Validate all players without importing the native CABT engine"
+    cmds:
+      - "{{.UV}} run python scripts/validate_player.py --all"
+
+  player:smoke:
+    desc: "Run a Docker smoke battle for NAME against OPPONENT (default random)"
+    cmds:
+      - task player:validate NAME="{{.NAME}}"
+      - task battle:docker PLAYER_A="{{.NAME}}" PLAYER_B="{{.OPPONENT}}"
+
+  data:download:
+    desc: Download competition data from Kaggle
+    deps: [install]
+    cmds:
+      - "{{.UV}} run python scripts/download_data.py"
+
+  data:extract-images:
+    desc: Extract card images from PDF into data/card_images
+    deps: [install]
+    cmds:
+      - "{{.UV}} run python scripts/extract_imgs_from_pdf.py"
+
+  data:build-jp-font:
+    desc: Build Japanese replay font subset from downloaded card data
+    deps: [install]
+    cmds:
+      - "{{.UV}} run python scripts/build_jp_font.py"
+
+  setup:assets:
+    desc: Download Kaggle data, extract card images, and build Japanese replay font
+    cmds:
+      - task data:download
+      - task data:extract-images
+      - task data:build-jp-font
+
+  docker:build:
+    desc: Build Docker image (when Dockerfile or lockfile changes)
+    cmds:
+      - REBUILD_IMAGE=1 BUILD_ONLY=1 ./scripts/run_battle_docker.sh
+
+  episode:summary:
+    desc: "Summarize episode.json (VAR EPISODE=path|--match id|--latest, MAX_TURN=n)"
+    deps: [install]
+    cmds:
+      - |
+        if [ -n "{{.EPISODE}}" ]; then
+          {{.UV}} run ptcg-episode summary "{{.EPISODE}}" {{if .MAX_TURN}}--max-turn {{.MAX_TURN}}{{end}}
+        elif [ -n "{{.MATCH}}" ]; then
+          {{.UV}} run ptcg-episode summary --match "{{.MATCH}}" {{if .MAX_TURN}}--max-turn {{.MAX_TURN}}{{end}}
+        else
+          {{.UV}} run ptcg-episode summary --latest {{if .MAX_TURN}}--max-turn {{.MAX_TURN}}{{end}}
+        fi
+
+  episode:list:
+    desc: List saved match replays under output/
+    deps: [install]
+    cmds:
+      - "{{.UV}} run ptcg-episode list"
+
+  lint:
+    desc: Run ruff linter
+    deps: [install:dev]
+    cmds:
+      - "{{.UV}} run ruff check ptcg scripts"
+
+  format:
+    desc: Format and fix code with ruff
+    deps: [install:dev]
+    cmds:
+      - "{{.UV}} run ruff format ptcg scripts"
+      - "{{.UV}} run ruff check --fix ptcg scripts"
+
+  typecheck:
+    desc: Run pyright type checker
+    deps: [install]
+    cmds:
+      - "{{.UV}}x pyright ptcg scripts players"
+
+  test:
+    desc: Run pytest
+    deps: [install:dev]
+    cmds:
+      - "{{.UV}} run pytest tests -q"
+
+  clean:
+    desc: Remove simulation replay output
+    cmds:
+      - find output -mindepth 1 ! -name .gitkeep -exec rm -rf {} +

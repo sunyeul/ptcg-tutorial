@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ptcg-simulation"
+version = "0.1.0"
+description = "Pokemon TCG battle simulation using Kaggle CABT environment"
+requires-python = ">=3.13"
+dependencies = [
+    "kaggle-environments>=1.30.1",
+    "kagglehub>=1.0.2",
+    "orjson>=3.10",
+    "pydantic>=2.10",
+    "pydantic-settings>=2.7",
+    "python-dotenv>=1.0",
+    "pymupdf>=1.27.2.3",
+    "rich>=13.9",
+    "typer>=0.15",
+]
+
+[project.scripts]
+ptcg-battle = "ptcg.battle.cli:main"
+ptcg-episode = "ptcg.episode.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.15.17",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["ptcg"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"ptcg/cabt/assets/NotoSansJP-subset.ttf" = "ptcg/cabt/assets/NotoSansJP-subset.ttf"

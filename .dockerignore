@@ -1,0 +1,8 @@
+.venv/
+.git/
+.cursor/
+__pycache__/
+*.pyc
+output/
+data/
+players/
