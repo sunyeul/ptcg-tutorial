@@ -1,0 +1,4 @@
+interface:
+  display_name: "Add PTCG Player"
+  short_description: "Scaffold and validate PTCG players"
+  default_prompt: "Use $add-ptcg-player to add or port a players/<name> agent, validate it, and run the Docker smoke workflow."

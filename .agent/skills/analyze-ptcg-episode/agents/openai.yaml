@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze PTCG Episode"
+  short_description: "Analyze CABT replay timelines"
+  default_prompt: "Use $analyze-ptcg-episode to parse an output/<match>/episode.json replay and explain the match flow, turning points, prize race, and agent behavior."
