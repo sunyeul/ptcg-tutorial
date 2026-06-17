@@ -1,0 +1,3307 @@
+{
+  "configuration": {
+    "decks": [
+      [
+        673,
+        673,
+        674,
+        674,
+        675,
+        675,
+        676,
+        676,
+        676,
+        677,
+        677,
+        677,
+        678,
+        678,
+        678,
+        678,
+        1102,
+        1102,
+        1102,
+        1102,
+        1123,
+        1123,
+        1141,
+        1141,
+        1141,
+        1141,
+        1142,
+        1142,
+        1142,
+        1142,
+        1152,
+        1152,
+        1152,
+        1152,
+        1159,
+        1182,
+        1182,
+        1192,
+        1192,
+        1192,
+        1192,
+        1227,
+        1227,
+        1227,
+        1227,
+        1252,
+        1252,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        1158,
+        721,
+        721,
+        722,
+        722,
+        722,
+        722,
+        723,
+        723,
+        723,
+        723,
+        1145,
+        1145,
+        1145,
+        1145,
+        1205,
+        1205,
+        1227,
+        1227,
+        1227,
+        1227,
+        1235,
+        1235,
+        1235,
+        1235,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    ],
+    "episodeSteps": 10000,
+    "actTimeout": 0,
+    "runTimeout": 3000
+  },
+  "rewards": [
+    1,
+    -1
+  ],
+  "steps": [
+    [
+      {
+        "visualize": [
+          {
+            "select": {
+              "type": "YesNo",
+              "context": "IsFirst",
+              "minCount": 1,
+              "maxCount": 1,
+              "remainDamageCounter": 0,
+              "remainEnergyCost": 0,
+              "option": [
+                {
+                  "type": "Yes"
+                },
+                {
+                  "type": "No"
+                }
+              ],
+              "deck": null,
+              "contextCard": null,
+              "effect": null
+            },
+            "logs": [],
+            "current": {
+              "turn": 0,
+              "turnActionCount": 1,
+              "yourIndex": 0,
+              "firstPlayer": -1,
+              "supporterPlayed": false,
+              "stadiumPlayed": false,
+              "energyAttached": false,
+              "retreated": false,
+              "result": -1,
+              "stadium": [],
+              "lookingCount": 0,
+              "looking": null,
+              "players": [
+                {
+                  "active": [],
+                  "bench": [],
+                  "benchMax": 5,
+                  "deckCount": 60,
+                  "discard": [],
+                  "prize": [],
+                  "handCount": 0,
+                  "hand": [],
+                  "deck": [
+                    {
+                      "id": 1102,
+                      "serial": 22,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 1182,
+                      "serial": 39,
+                      "playerIndex": 0,
+                      "name": "Boss’s Orders"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 30,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 34,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 44,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 53,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1123,
+                      "serial": 23,
+                      "playerIndex": 0,
+                      "name": "Switch"
+                    },
+                    {
+                      "id": 673,
+                      "serial": 4,
+                      "playerIndex": 0,
+                      "name": "Makuhita"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 16,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 1159,
+                      "serial": 37,
+                      "playerIndex": 0,
+                      "name": "Hero’s Cape"
+                    },
+                    {
+                      "id": 675,
+                      "serial": 7,
+                      "playerIndex": 0,
+                      "name": "Lunatone"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 36,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 33,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 32,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 25,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 677,
+                      "serial": 14,
+                      "playerIndex": 0,
+                      "name": "Riolu"
+                    },
+                    {
+                      "id": 1102,
+                      "serial": 20,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 43,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 677,
+                      "serial": 13,
+                      "playerIndex": 0,
+                      "name": "Riolu"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 45,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 58,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 41,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 27,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 46,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 1252,
+                      "serial": 49,
+                      "playerIndex": 0,
+                      "name": "Gravity Mountain"
+                    },
+                    {
+                      "id": 676,
+                      "serial": 11,
+                      "playerIndex": 0,
+                      "name": "Solrock"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 56,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 57,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 676,
+                      "serial": 9,
+                      "playerIndex": 0,
+                      "name": "Solrock"
+                    },
+                    {
+                      "id": 677,
+                      "serial": 12,
+                      "playerIndex": 0,
+                      "name": "Riolu"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 40,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 1102,
+                      "serial": 21,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 1123,
+                      "serial": 24,
+                      "playerIndex": 0,
+                      "name": "Switch"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 17,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 1102,
+                      "serial": 19,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 18,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 42,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 50,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 35,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 674,
+                      "serial": 5,
+                      "playerIndex": 0,
+                      "name": "Hariyama"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 26,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 54,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 59,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 62,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 15,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 674,
+                      "serial": 6,
+                      "playerIndex": 0,
+                      "name": "Hariyama"
+                    },
+                    {
+                      "id": 675,
+                      "serial": 8,
+                      "playerIndex": 0,
+                      "name": "Lunatone"
+                    },
+                    {
+                      "id": 1182,
+                      "serial": 38,
+                      "playerIndex": 0,
+                      "name": "Boss’s Orders"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 28,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 51,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 55,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 29,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 676,
+                      "serial": 10,
+                      "playerIndex": 0,
+                      "name": "Solrock"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 52,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 31,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 1252,
+                      "serial": 48,
+                      "playerIndex": 0,
+                      "name": "Gravity Mountain"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 61,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 673,
+                      "serial": 3,
+                      "playerIndex": 0,
+                      "name": "Makuhita"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 60,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 47,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    }
+                  ],
+                  "poisoned": false,
+                  "burned": false,
+                  "asleep": false,
+                  "paralyzed": false,
+                  "confused": false
+                },
+                {
+                  "active": [],
+                  "bench": [],
+                  "benchMax": 5,
+                  "deckCount": 60,
+                  "discard": [],
+                  "prize": [],
+                  "handCount": 0,
+                  "hand": [],
+                  "deck": [
+                    {
+                      "id": 3,
+                      "serial": 110,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 118,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 120,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 113,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 109,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 85,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 100,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 94,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 92,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 82,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 74,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 116,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 107,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 99,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 68,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 73,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 87,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 83,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 119,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 98,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1205,
+                      "serial": 78,
+                      "playerIndex": 1,
+                      "name": "Cyrano"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 111,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 66,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 103,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 88,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 76,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 721,
+                      "serial": 65,
+                      "playerIndex": 1,
+                      "name": "Kyogre"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 90,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 86,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 104,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 72,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 77,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 89,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 117,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 108,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 122,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 84,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 67,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 80,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 71,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 106,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 70,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 91,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 102,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 69,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 115,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 112,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 114,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 721,
+                      "serial": 64,
+                      "playerIndex": 1,
+                      "name": "Kyogre"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 93,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 81,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 121,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1205,
+                      "serial": 79,
+                      "playerIndex": 1,
+                      "name": "Cyrano"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 97,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 101,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 95,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1158,
+                      "serial": 63,
+                      "playerIndex": 1,
+                      "name": "Maximum Belt"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 105,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 75,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 96,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    }
+                  ],
+                  "poisoned": false,
+                  "burned": false,
+                  "asleep": false,
+                  "paralyzed": false,
+                  "confused": false
+                }
+              ]
+            },
+            "selected": null,
+            "obs": {
+              "remainingOverageTime": 600,
+              "step": 0,
+              "select": null,
+              "logs": [],
+              "current": null
+            },
+            "action": [
+              [
+                673,
+                673,
+                674,
+                674,
+                675,
+                675,
+                676,
+                676,
+                676,
+                677,
+                677,
+                677,
+                678,
+                678,
+                678,
+                678,
+                1102,
+                1102,
+                1102,
+                1102,
+                1123,
+                1123,
+                1141,
+                1141,
+                1141,
+                1141,
+                1142,
+                1142,
+                1142,
+                1142,
+                1152,
+                1152,
+                1152,
+                1152,
+                1159,
+                1182,
+                1182,
+                1192,
+                1192,
+                1192,
+                1192,
+                1227,
+                1227,
+                1227,
+                1227,
+                1252,
+                1252,
+                6,
+                6,
+                6,
+                6,
+                6,
+                6,
+                6,
+                6,
+                6,
+                6,
+                6,
+                6,
+                6
+              ],
+              [
+                1158,
+                721,
+                721,
+                722,
+                722,
+                722,
+                722,
+                723,
+                723,
+                723,
+                723,
+                1145,
+                1145,
+                1145,
+                1145,
+                1205,
+                1205,
+                1227,
+                1227,
+                1227,
+                1227,
+                1235,
+                1235,
+                1235,
+                1235,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "select": {
+              "type": "Card",
+              "context": "SetupActivePokemon",
+              "minCount": 1,
+              "maxCount": 1,
+              "remainDamageCounter": 0,
+              "remainEnergyCost": 0,
+              "option": [
+                {
+                  "type": "Card",
+                  "area": 2,
+                  "index": 2,
+                  "playerIndex": 0
+                }
+              ],
+              "deck": null,
+              "contextCard": null,
+              "effect": null
+            },
+            "logs": [
+              {
+                "type": "Draw",
+                "playerIndex": 0,
+                "cardId": 1227,
+                "serial": 47
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 0,
+                "cardId": 6,
+                "serial": 60
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 0,
+                "cardId": 673,
+                "serial": 3
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 0,
+                "cardId": 6,
+                "serial": 61
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 0,
+                "cardId": 1252,
+                "serial": 48
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 0,
+                "cardId": 1142,
+                "serial": 31
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 0,
+                "cardId": 6,
+                "serial": 52
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 96
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 1145,
+                "serial": 75
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 105
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 1158,
+                "serial": 63
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 95
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 101
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 97
+              },
+              {
+                "type": "HasBasicPokemon",
+                "playerIndex": 0,
+                "hasBasicPokemon": true
+              },
+              {
+                "type": "HasBasicPokemon",
+                "playerIndex": 1,
+                "hasBasicPokemon": false
+              }
+            ],
+            "current": {
+              "turn": 0,
+              "turnActionCount": 2,
+              "yourIndex": 0,
+              "firstPlayer": 0,
+              "supporterPlayed": false,
+              "stadiumPlayed": false,
+              "energyAttached": false,
+              "retreated": false,
+              "result": -1,
+              "stadium": [],
+              "lookingCount": 0,
+              "looking": null,
+              "players": [
+                {
+                  "active": [],
+                  "bench": [],
+                  "benchMax": 5,
+                  "deckCount": 53,
+                  "discard": [],
+                  "prize": [],
+                  "handCount": 7,
+                  "hand": [
+                    {
+                      "id": 1227,
+                      "serial": 47,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 60,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 673,
+                      "serial": 3,
+                      "playerIndex": 0,
+                      "name": "Makuhita"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 61,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1252,
+                      "serial": 48,
+                      "playerIndex": 0,
+                      "name": "Gravity Mountain"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 31,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 52,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    }
+                  ],
+                  "deck": [
+                    {
+                      "id": 1102,
+                      "serial": 22,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 1182,
+                      "serial": 39,
+                      "playerIndex": 0,
+                      "name": "Boss’s Orders"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 30,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 34,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 44,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 53,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1123,
+                      "serial": 23,
+                      "playerIndex": 0,
+                      "name": "Switch"
+                    },
+                    {
+                      "id": 673,
+                      "serial": 4,
+                      "playerIndex": 0,
+                      "name": "Makuhita"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 16,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 1159,
+                      "serial": 37,
+                      "playerIndex": 0,
+                      "name": "Hero’s Cape"
+                    },
+                    {
+                      "id": 675,
+                      "serial": 7,
+                      "playerIndex": 0,
+                      "name": "Lunatone"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 36,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 33,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 32,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 25,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 677,
+                      "serial": 14,
+                      "playerIndex": 0,
+                      "name": "Riolu"
+                    },
+                    {
+                      "id": 1102,
+                      "serial": 20,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 43,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 677,
+                      "serial": 13,
+                      "playerIndex": 0,
+                      "name": "Riolu"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 45,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 58,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 41,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 27,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 46,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 1252,
+                      "serial": 49,
+                      "playerIndex": 0,
+                      "name": "Gravity Mountain"
+                    },
+                    {
+                      "id": 676,
+                      "serial": 11,
+                      "playerIndex": 0,
+                      "name": "Solrock"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 56,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 57,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 676,
+                      "serial": 9,
+                      "playerIndex": 0,
+                      "name": "Solrock"
+                    },
+                    {
+                      "id": 677,
+                      "serial": 12,
+                      "playerIndex": 0,
+                      "name": "Riolu"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 40,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 1102,
+                      "serial": 21,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 1123,
+                      "serial": 24,
+                      "playerIndex": 0,
+                      "name": "Switch"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 17,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 1102,
+                      "serial": 19,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 18,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 42,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 50,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 35,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 674,
+                      "serial": 5,
+                      "playerIndex": 0,
+                      "name": "Hariyama"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 26,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 54,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 59,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 62,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 15,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 674,
+                      "serial": 6,
+                      "playerIndex": 0,
+                      "name": "Hariyama"
+                    },
+                    {
+                      "id": 675,
+                      "serial": 8,
+                      "playerIndex": 0,
+                      "name": "Lunatone"
+                    },
+                    {
+                      "id": 1182,
+                      "serial": 38,
+                      "playerIndex": 0,
+                      "name": "Boss’s Orders"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 28,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 51,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 55,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 29,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 676,
+                      "serial": 10,
+                      "playerIndex": 0,
+                      "name": "Solrock"
+                    }
+                  ],
+                  "poisoned": false,
+                  "burned": false,
+                  "asleep": false,
+                  "paralyzed": false,
+                  "confused": false
+                },
+                {
+                  "active": [],
+                  "bench": [],
+                  "benchMax": 5,
+                  "deckCount": 53,
+                  "discard": [],
+                  "prize": [],
+                  "handCount": 7,
+                  "hand": [
+                    {
+                      "id": 3,
+                      "serial": 96,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 75,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 105,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1158,
+                      "serial": 63,
+                      "playerIndex": 1,
+                      "name": "Maximum Belt"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 95,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 101,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 97,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    }
+                  ],
+                  "deck": [
+                    {
+                      "id": 3,
+                      "serial": 110,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 118,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 120,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 113,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 109,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 85,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 100,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 94,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 92,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 82,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 74,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 116,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 107,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 99,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 68,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 73,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 87,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 83,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 119,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 98,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1205,
+                      "serial": 78,
+                      "playerIndex": 1,
+                      "name": "Cyrano"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 111,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 66,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 103,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 88,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 76,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 721,
+                      "serial": 65,
+                      "playerIndex": 1,
+                      "name": "Kyogre"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 90,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 86,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 104,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 72,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 77,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 89,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 117,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 108,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 122,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 84,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 67,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 80,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 71,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 106,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 70,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 91,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 102,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 69,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 115,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 112,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 114,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 721,
+                      "serial": 64,
+                      "playerIndex": 1,
+                      "name": "Kyogre"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 93,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 81,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 121,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1205,
+                      "serial": 79,
+                      "playerIndex": 1,
+                      "name": "Cyrano"
+                    }
+                  ],
+                  "poisoned": false,
+                  "burned": false,
+                  "asleep": false,
+                  "paralyzed": false,
+                  "confused": false
+                }
+              ]
+            },
+            "selected": [
+              0
+            ],
+            "obs": {
+              "remainingOverageTime": 599.999966,
+              "step": 1,
+              "select": {
+                "type": 9,
+                "context": 41,
+                "minCount": 1,
+                "maxCount": 1,
+                "remainDamageCounter": 0,
+                "remainEnergyCost": 0,
+                "option": [
+                  {
+                    "type": 1
+                  },
+                  {
+                    "type": 2
+                  }
+                ],
+                "deck": null,
+                "contextCard": null,
+                "effect": null
+              },
+              "logs": [],
+              "current": {
+                "turn": 0,
+                "turnActionCount": 1,
+                "yourIndex": 0,
+                "firstPlayer": -1,
+                "supporterPlayed": false,
+                "stadiumPlayed": false,
+                "energyAttached": false,
+                "retreated": false,
+                "result": -1,
+                "stadium": [],
+                "looking": null,
+                "players": [
+                  {
+                    "active": [],
+                    "bench": [],
+                    "benchMax": 5,
+                    "deckCount": 60,
+                    "discard": [],
+                    "prize": [],
+                    "handCount": 0,
+                    "hand": [],
+                    "poisoned": false,
+                    "burned": false,
+                    "asleep": false,
+                    "paralyzed": false,
+                    "confused": false
+                  },
+                  {
+                    "active": [],
+                    "bench": [],
+                    "benchMax": 5,
+                    "deckCount": 60,
+                    "discard": [],
+                    "prize": [],
+                    "handCount": 0,
+                    "hand": null,
+                    "poisoned": false,
+                    "burned": false,
+                    "asleep": false,
+                    "paralyzed": false,
+                    "confused": false
+                  }
+                ]
+              }
+            },
+            "action": [
+              [
+                0
+              ],
+              []
+            ]
+          },
+          {
+            "select": {
+              "type": "Card",
+              "context": "SetupActivePokemon",
+              "minCount": 1,
+              "maxCount": 1,
+              "remainDamageCounter": 0,
+              "remainEnergyCost": 0,
+              "option": [
+                {
+                  "type": "Card",
+                  "area": 2,
+                  "index": 6,
+                  "playerIndex": 1
+                }
+              ],
+              "deck": null,
+              "contextCard": null,
+              "effect": null
+            },
+            "logs": [
+              {
+                "type": "MoveCard",
+                "playerIndex": 0,
+                "cardId": 673,
+                "serial": 3,
+                "fromArea": 2,
+                "toArea": 4
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 0,
+                "cardId": 676,
+                "serial": 10,
+                "fromArea": 1,
+                "toArea": 6
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 0,
+                "cardId": 1142,
+                "serial": 29,
+                "fromArea": 1,
+                "toArea": 6
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 0,
+                "cardId": 6,
+                "serial": 55,
+                "fromArea": 1,
+                "toArea": 6
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 0,
+                "cardId": 6,
+                "serial": 51,
+                "fromArea": 1,
+                "toArea": 6
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 0,
+                "cardId": 1141,
+                "serial": 28,
+                "fromArea": 1,
+                "toArea": 6
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 0,
+                "cardId": 1182,
+                "serial": 38,
+                "fromArea": 1,
+                "toArea": 6
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 97,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 101,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 95,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 1158,
+                "serial": 63,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 105,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 1145,
+                "serial": 75,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 96,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "Shuffle",
+                "playerIndex": 1
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 91
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 723,
+                "serial": 70
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 1145,
+                "serial": 75
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 1227,
+                "serial": 80
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 1235,
+                "serial": 85
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 103
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 93
+              },
+              {
+                "type": "HasBasicPokemon",
+                "playerIndex": 1,
+                "hasBasicPokemon": false
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 93,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 103,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 1235,
+                "serial": 85,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 1227,
+                "serial": 80,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 1145,
+                "serial": 75,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 723,
+                "serial": 70,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "MoveCard",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 91,
+                "fromArea": 2,
+                "toArea": 1
+              },
+              {
+                "type": "Shuffle",
+                "playerIndex": 1
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 114
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 88
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 1227,
+                "serial": 82
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 1227,
+                "serial": 80
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 1235,
+                "serial": 85
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 3,
+                "serial": 108
+              },
+              {
+                "type": "Draw",
+                "playerIndex": 1,
+                "cardId": 722,
+                "serial": 66
+              },
+              {
+                "type": "HasBasicPokemon",
+                "playerIndex": 1,
+                "hasBasicPokemon": true
+              }
+            ],
+            "current": {
+              "turn": 0,
+              "turnActionCount": 3,
+              "yourIndex": 1,
+              "firstPlayer": 0,
+              "supporterPlayed": false,
+              "stadiumPlayed": false,
+              "energyAttached": false,
+              "retreated": false,
+              "result": -1,
+              "stadium": [],
+              "lookingCount": 0,
+              "looking": null,
+              "players": [
+                {
+                  "active": [
+                    {
+                      "id": 673,
+                      "serial": 3,
+                      "playerIndex": 0,
+                      "name": "Makuhita",
+                      "hp": 80,
+                      "maxHp": 80,
+                      "appearThisTurn": true,
+                      "energies": [],
+                      "energyCards": [],
+                      "tools": [],
+                      "preEvolution": []
+                    }
+                  ],
+                  "bench": [],
+                  "benchMax": 5,
+                  "deckCount": 47,
+                  "discard": [],
+                  "prize": [
+                    {
+                      "id": 676,
+                      "serial": 10,
+                      "playerIndex": 0,
+                      "name": "Solrock"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 29,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 55,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 51,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 28,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 1182,
+                      "serial": 38,
+                      "playerIndex": 0,
+                      "name": "Boss’s Orders"
+                    }
+                  ],
+                  "handCount": 6,
+                  "hand": [
+                    {
+                      "id": 1227,
+                      "serial": 47,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 60,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 61,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1252,
+                      "serial": 48,
+                      "playerIndex": 0,
+                      "name": "Gravity Mountain"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 31,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 52,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    }
+                  ],
+                  "deck": [
+                    {
+                      "id": 1102,
+                      "serial": 22,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 1182,
+                      "serial": 39,
+                      "playerIndex": 0,
+                      "name": "Boss’s Orders"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 30,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 34,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 44,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 53,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1123,
+                      "serial": 23,
+                      "playerIndex": 0,
+                      "name": "Switch"
+                    },
+                    {
+                      "id": 673,
+                      "serial": 4,
+                      "playerIndex": 0,
+                      "name": "Makuhita"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 16,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 1159,
+                      "serial": 37,
+                      "playerIndex": 0,
+                      "name": "Hero’s Cape"
+                    },
+                    {
+                      "id": 675,
+                      "serial": 7,
+                      "playerIndex": 0,
+                      "name": "Lunatone"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 36,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 33,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 1142,
+                      "serial": 32,
+                      "playerIndex": 0,
+                      "name": "Fighting Gong"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 25,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 677,
+                      "serial": 14,
+                      "playerIndex": 0,
+                      "name": "Riolu"
+                    },
+                    {
+                      "id": 1102,
+                      "serial": 20,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 43,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 677,
+                      "serial": 13,
+                      "playerIndex": 0,
+                      "name": "Riolu"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 45,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 58,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 41,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 27,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 46,
+                      "playerIndex": 0,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 1252,
+                      "serial": 49,
+                      "playerIndex": 0,
+                      "name": "Gravity Mountain"
+                    },
+                    {
+                      "id": 676,
+                      "serial": 11,
+                      "playerIndex": 0,
+                      "name": "Solrock"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 56,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 57,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 676,
+                      "serial": 9,
+                      "playerIndex": 0,
+                      "name": "Solrock"
+                    },
+                    {
+                      "id": 677,
+                      "serial": 12,
+                      "playerIndex": 0,
+                      "name": "Riolu"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 40,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 1102,
+                      "serial": 21,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 1123,
+                      "serial": 24,
+                      "playerIndex": 0,
+                      "name": "Switch"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 17,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 1102,
+                      "serial": 19,
+                      "playerIndex": 0,
+                      "name": "Dusk Ball"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 18,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 1192,
+                      "serial": 42,
+                      "playerIndex": 0,
+                      "name": "Carmine"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 50,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 1152,
+                      "serial": 35,
+                      "playerIndex": 0,
+                      "name": "Poké Pad"
+                    },
+                    {
+                      "id": 674,
+                      "serial": 5,
+                      "playerIndex": 0,
+                      "name": "Hariyama"
+                    },
+                    {
+                      "id": 1141,
+                      "serial": 26,
+                      "playerIndex": 0,
+                      "name": "Premium Power Pro"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 54,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 59,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 6,
+                      "serial": 62,
+                      "playerIndex": 0,
+                      "name": "Basic {F} Energy"
+                    },
+                    {
+                      "id": 678,
+                      "serial": 15,
+                      "playerIndex": 0,
+                      "name": "Mega Lucario ex"
+                    },
+                    {
+                      "id": 674,
+                      "serial": 6,
+                      "playerIndex": 0,
+                      "name": "Hariyama"
+                    },
+                    {
+                      "id": 675,
+                      "serial": 8,
+                      "playerIndex": 0,
+                      "name": "Lunatone"
+                    }
+                  ],
+                  "poisoned": false,
+                  "burned": false,
+                  "asleep": false,
+                  "paralyzed": false,
+                  "confused": false
+                },
+                {
+                  "active": [],
+                  "bench": [],
+                  "benchMax": 5,
+                  "deckCount": 53,
+                  "discard": [],
+                  "prize": [],
+                  "handCount": 7,
+                  "hand": [
+                    {
+                      "id": 3,
+                      "serial": 114,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 88,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 82,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 80,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 85,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 108,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 66,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    }
+                  ],
+                  "deck": [
+                    {
+                      "id": 3,
+                      "serial": 94,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 93,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 74,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 112,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 67,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 97,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 75,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 70,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 121,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 91,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 104,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 86,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 81,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 102,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 98,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 95,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 119,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1205,
+                      "serial": 79,
+                      "playerIndex": 1,
+                      "name": "Cyrano"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 99,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 117,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 113,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 96,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 69,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 77,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 721,
+                      "serial": 65,
+                      "playerIndex": 1,
+                      "name": "Kyogre"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 100,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 115,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 101,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1227,
+                      "serial": 83,
+                      "playerIndex": 1,
+                      "name": "Lillie's Determination"
+                    },
+                    {
+                      "id": 722,
+                      "serial": 68,
+                      "playerIndex": 1,
+                      "name": "Snover"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 109,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 89,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 721,
+                      "serial": 64,
+                      "playerIndex": 1,
+                      "name": "Kyogre"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 107,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 122,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 84,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 1205,
+                      "serial": 78,
+                      "playerIndex": 1,
+                      "name": "Cyrano"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 120,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 111,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 110,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 116,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1235,
+                      "serial": 87,
+                      "playerIndex": 1,
+                      "name": "Waitress"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 103,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 118,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 1145,
+                      "serial": 76,
+                      "playerIndex": 1,
+                      "name": "Mega Signal"
+                    },
+                    {
+                      "id": 1158,
+                      "serial": 63,
+                      "playerIndex": 1,
+                      "name": "Maximum Belt"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 90,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 106,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 72,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 105,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 71,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 723,
+                      "serial": 73,
+                      "playerIndex": 1,
+                      "name": "Mega Abomasnow ex"
+                    },
+                    {
+                      "id": 3,
+                      "serial": 92,
+                      "playerIndex": 1,
+                      "name": "Basic {W} Energy"
+                    }
+                  ],
+                  "poisoned": false,
+                  "burned": false,
+                  "asleep": false,
+                  "paralyzed": false,
+                  "confused": false
+                }
+              ]
+            },
+            "selected": [
+              0
+            ],
+            "obs": {
+              "remainingOverageTime": 599.9998039999999,
+              "step": 2,
+              "select": {
+                "type": 1,
+                "context": 1,
+                "minCount": 1,
+                "maxCount": 1,
+                "remainDamageCounter": 0,
+                "remainEnergyCost": 0,
+                "option": [
+                  {
+                    "type": 3,
+                    "area": 2,
+                    "index": 2,
+                    "playerIndex": 0
+                  }
+                ],
+                "deck": null,
+                "contextCard": null,
+                "effect": null
+              },
+              "logs": [
+                {
+                  "type": 4,
+                  "playerIndex": 0,
+                  "cardId": 1227,
+                  "serial": 47
+                },
+                {
+                  "type": 4,
+                  "playerIndex": 0,
+                  "cardId": 6,
+                  "serial": 60
+                },
+                {
+                  "type": 4,
+                  "playerIndex": 0,
+                  "cardId": 673,
+                  "serial": 3
+                },
+                {
+                  "type": 4,
+                  "playerIndex": 0,
+                  "cardId": 6,
+                  "serial": 61
+                },
+                {
+                  "type": 4,
+                  "playerIndex": 0,
+                  "cardId": 1252,
+                  "serial": 48
+                },
+                {
+                  "type": 4,
+                  "playerIndex": 0,
+                  "cardId": 1142,
+                  "serial": 31
+                },
+                {
+                  "type": 4,
+                  "playerIndex": 0,
+                  "cardId": 6,
+                  "serial": 52
+                },
+                {
+                  "type": 5,
+                  "playerIndex": 1
+                },
+                {
+                  "type": 5,
+                  "playerIndex": 1
+                },
+                {
+                  "type": 5,
+                  "playerIndex": 1
+                },
+                {
+                  "type": 5,
+                  "playerIndex": 1
+                },
+                {
+                  "type": 5,
+                  "playerIndex": 1
+                },
+                {
+                  "type": 5,
+                  "playerIndex": 1
+                },
+                {
+                  "type": 5,
+                  "playerIndex": 1
+                },
+                {
+                  "type": 1,
+                  "playerIndex": 0,
+                  "hasBasicPokemon": true
+                },
+                {
+                  "type": 1,
+                  "playerIndex": 1,
+                  "hasBasicPokemon": false
+                }
+              ],
+              "current": {
+                "turn": 0,
+                "turnActionCount": 2,
+                "yourIndex": 0,
+                "firstPlayer": 0,
+                "supporterPlayed": false,
+                "stadiumPlayed": false,
+                "energyAttached": false,
+                "retreated": false,
+                "result": -1,
+                "stadium": [],
+                "looking": null,
+                "players": [
+                  {
+                    "active": [],
+                    "bench": [],
+                    "benchMax": 5,
+                    "deckCount": 53,
+                    "discard": [],
+                    "prize": [],
+                    "handCount": 7,
+                    "hand": [
+                      {
+                        "id": 1227,
+                        "serial": 47,
+                        "playerIndex": 0
+                      },
+                      {
+                        "id": 6,
+                        "serial": 60,
+                        "playerIndex": 0
+                      },
+                      {
+                        "id": 673,
+                        "serial": 3,
+                        "playerIndex": 0
+                      },
+                      {
+                        "id": 6,
+                        "serial": 61,
+                        "playerIndex": 0
+                      },
+                      {
+                        "id": 1252,
+                        "serial": 48,
+                        "playerIndex": 0
+                      },
+                      {
+                        "id": 1142,
+                        "serial": 31,
+                        "playerIndex": 0
+                      },
+                      {
+                        "id": 6,
+                        "serial": 52,
+                        "playerIndex": 0
+                      }
+                    ],
+                    "poisoned": false,
+                    "burned": false,
+                    "asleep": false,
+                    "paralyzed": false,
+                    "confused": false
+                  },
+                  {
+                    "active": [],
+                    "bench": [],
+                    "benchMax": 5,
+                    "deckCount": 53,
+                    "discard": [],
+                    "prize": [],
+                    "handCount": 7,
+                    "hand": null,
+                    "poisoned": false,
+                    "burned": false,
+                    "asleep": false,
+                    "paralyzed": false,
+                    "confused": false
+                  }
+                ]
+              }
+            },
+            "action": [
+              [
+                0
+              ],
+              []
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}
