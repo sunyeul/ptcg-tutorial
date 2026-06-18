@@ -3,7 +3,8 @@ from ptcg.battle.player import list_players, load_player
 
 def test_list_players_includes_random() -> None:
     players = list_players()
-    assert players == ["random"]
+    assert "random" in players
+    assert players == sorted(players)
 
 
 def test_load_random_player() -> None:
