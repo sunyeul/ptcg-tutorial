@@ -27,7 +27,9 @@ def _get_cabt_mod():
 def validate_viewer_mode(viewer_mode: str) -> str:
     if viewer_mode not in VIEWER_MODES:
         expected = ", ".join(sorted(VIEWER_MODES))
-        raise ValueError(f"invalid viewer_mode {viewer_mode!r}; expected one of: {expected}")
+        raise ValueError(
+            f"invalid viewer_mode {viewer_mode!r}; expected one of: {expected}"
+        )
     return viewer_mode
 
 

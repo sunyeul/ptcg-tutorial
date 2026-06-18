@@ -55,7 +55,14 @@ def test_battle_cli_rejects_invalid_viewer_mode(monkeypatch: Any) -> None:
 
     result = runner.invoke(
         battle_cli.app,
-        ["--player-a", "random", "--player-b", "random", "--viewer-mode", "table-judge"],
+        [
+            "--player-a",
+            "random",
+            "--player-b",
+            "random",
+            "--viewer-mode",
+            "table-judge",
+        ],
     )
 
     assert result.exit_code != 0

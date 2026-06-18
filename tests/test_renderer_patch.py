@@ -5,8 +5,12 @@ import pytest
 from ptcg.cabt.renderer import patch as renderer_patch
 
 
-def test_build_renderer_js_defaults_to_spectator(monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.setattr(renderer_patch, "load_card_images", lambda image_dir: ({}, None))
+def test_build_renderer_js_defaults_to_spectator(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr(
+        renderer_patch, "load_card_images", lambda image_dir: ({}, None)
+    )
     monkeypatch.setattr(renderer_patch, "load_jp_card_names", lambda jp_card_data: {})
 
     js = renderer_patch.build_renderer_js()
@@ -20,7 +24,9 @@ def test_build_renderer_js_injects_player_viewer_mode(
     monkeypatch: pytest.MonkeyPatch,
     viewer_mode: str,
 ) -> None:
-    monkeypatch.setattr(renderer_patch, "load_card_images", lambda image_dir: ({}, None))
+    monkeypatch.setattr(
+        renderer_patch, "load_card_images", lambda image_dir: ({}, None)
+    )
     monkeypatch.setattr(renderer_patch, "load_jp_card_names", lambda jp_card_data: {})
 
     js = renderer_patch.build_renderer_js(viewer_mode=viewer_mode)
@@ -37,7 +43,9 @@ def test_build_renderer_js_rejects_invalid_viewer_mode() -> None:
 def test_renderer_template_contains_pov_resolution_helpers(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    monkeypatch.setattr(renderer_patch, "load_card_images", lambda image_dir: ({}, None))
+    monkeypatch.setattr(
+        renderer_patch, "load_card_images", lambda image_dir: ({}, None)
+    )
     monkeypatch.setattr(renderer_patch, "load_jp_card_names", lambda jp_card_data: {})
 
     js = renderer_patch.build_renderer_js(viewer_mode="player-0")
@@ -46,7 +54,4 @@ def test_renderer_template_contains_pov_resolution_helpers(
     assert "function redactCurrentForPov(current, playerIndex)" in js
     assert "function redactLogsForPov(logs, playerIndex)" in js
     assert "obsCurrent.yourIndex === playerIndex" in js
-    assert (
-        'type === 4 || type === 5 || type === "Draw" || type === "PrivateDraw"'
-        in js
-    )
+    assert 'type === 4 || type === 5 || type === "Draw" || type === "PrivateDraw"' in js

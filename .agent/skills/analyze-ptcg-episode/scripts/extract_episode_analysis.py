@@ -44,7 +44,15 @@ def remember_names(frames: list[dict[str, Any]]) -> dict[int, str]:
     for frame in frames:
         current = frame.get("current") or {}
         for player in current.get("players") or []:
-            for key in ("active", "bench", "hand", "discard", "deck", "prize", "looking"):
+            for key in (
+                "active",
+                "bench",
+                "hand",
+                "discard",
+                "deck",
+                "prize",
+                "looking",
+            ):
                 value = player.get(key)
                 if isinstance(value, list):
                     for card in value:
@@ -141,7 +149,9 @@ def extract(episode_path: Path) -> dict[str, Any]:
                     {
                         **base,
                         "player_index": player_index,
-                        "player": names[player_index] if isinstance(player_index, int) and player_index < len(names) else player_index,
+                        "player": names[player_index]
+                        if isinstance(player_index, int) and player_index < len(names)
+                        else player_index,
                         "board": board_summary(frame, names),
                     }
                 )
@@ -150,7 +160,9 @@ def extract(episode_path: Path) -> dict[str, Any]:
                 pending_attack = {
                     **base,
                     "player_index": player_index,
-                    "player": names[player_index] if isinstance(player_index, int) and player_index < len(names) else player_index,
+                    "player": names[player_index]
+                    if isinstance(player_index, int) and player_index < len(names)
+                    else player_index,
                     "attacker": card_label(log.get("cardId"), card_names),
                     "attack_id": log.get("attackId"),
                     "hp_changes": [],
@@ -196,8 +208,12 @@ def extract(episode_path: Path) -> dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Extract compact analysis facts from CABT episode.json.")
-    parser.add_argument("episode", type=Path, help="Path to output/<match_id>/episode.json")
+    parser = argparse.ArgumentParser(
+        description="Extract compact analysis facts from CABT episode.json."
+    )
+    parser.add_argument(
+        "episode", type=Path, help="Path to output/<match_id>/episode.json"
+    )
     parser.add_argument("--pretty", action="store_true", help="Pretty-print JSON")
     args = parser.parse_args()
 

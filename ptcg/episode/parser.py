@@ -34,7 +34,9 @@ def parse_episode(
     card_names = _collect_card_names(data)
     frames = _parse_visualize_frames(data, card_names, names)
     rewards_raw = data.get("rewards") or [None, None]
-    rewards: list[int | None] = list(rewards_raw) if isinstance(rewards_raw, list) else [None, None]
+    rewards: list[int | None] = (
+        list(rewards_raw) if isinstance(rewards_raw, list) else [None, None]
+    )
     winner = _winner_from_rewards(rewards)
     return EpisodeSummary(
         episode_path=path,
