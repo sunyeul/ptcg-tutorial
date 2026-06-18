@@ -12,11 +12,13 @@ def _get_battle_data() -> dict:
     """
     sd = lib.GetBattleData(Battle.battle_ptr)
     Battle.obs = json.loads(sd.json.decode())
-    Battle.obs["search_begin_input"] = ctypes.string_at(sd.data, sd.count).decode("ascii")
+    Battle.obs["search_begin_input"] = ctypes.string_at(sd.data, sd.count).decode(
+        "ascii"
+    )
     return Battle.obs
 
 
-def battle_start(deck0: list[int], deck1: list[int]) -> tuple[dict, StartData]:
+def battle_start(deck0: list[int], deck1: list[int]) -> tuple[dict | None, StartData]:
     """Start the battle.
 
     Args:
@@ -34,7 +36,7 @@ def battle_start(deck0: list[int], deck1: list[int]) -> tuple[dict, StartData]:
     arg = (ctypes.c_int * len(cards))(*cards)
     start_data = lib.BattleStart(arg)
     Battle.battle_ptr = start_data.battlePtr
-    if Battle.battle_ptr == None or Battle.battle_ptr == 0:
+    if Battle.battle_ptr is None or Battle.battle_ptr == 0:
         return (None, start_data)
     else:
         return (_get_battle_data(), start_data)
@@ -54,7 +56,9 @@ def battle_select(select_list: list[int]) -> dict:
     Returns:
         dict: Next observation.
     """
-    if not isinstance(select_list, list) or not all(isinstance(i, int) for i in select_list):
+    if not isinstance(select_list, list) or not all(
+        isinstance(i, int) for i in select_list
+    ):
         raise ValueError("select_list is not list[int]")
     arg = (ctypes.c_int * len(select_list))(*select_list)
     err = lib.Select(Battle.battle_ptr, arg, len(select_list))
