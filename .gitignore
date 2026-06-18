@@ -12,13 +12,6 @@ wheels/
 # environment variables
 .env
 
-# local players
-players/*
-!players/random/
-!players/random/**
-players/random/__pycache__/
-players/random/**/*.py[oc]
-
 # data
 data/*
 !data/card_images/
